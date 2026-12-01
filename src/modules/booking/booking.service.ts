@@ -1,6 +1,26 @@
 import { AppError } from "../../utils/app-error.js";
-import { findEventForBooking, insertBooking } from "./booking.repository.js";
+import { findBookingsByAttendee, findEventForBooking, insertBooking } from "./booking.repository.js";
 import type { CreateBookingInput } from "./booking.validations.js";
+
+
+export const listBookings = async (userId: number) => {
+  const rows = await findBookingsByAttendee(userId);
+
+  return rows.map((b) => ({
+    id: b.id,
+    event: {
+      id: b.event_id,
+      title: b.title,
+      date: b.date,
+      location: b.location,
+    },
+    tickets_booked: b.tickets_booked,
+    total_price: b.total_price,
+    status: b.status,
+    created_at: b.created_at,
+  }));
+};
+
 
 export const createBooking = async (
   input: CreateBookingInput,
