@@ -5,6 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
+    "db:setup": "node --env-file-if-exists=.env --import tsx --input-type=module -e \"import { setupDatabase } from './src/config/db.ts'; await setupDatabase();\"",
     "dev": "node --env-file-if-exists=.env --import tsx --watch src/server.ts",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
