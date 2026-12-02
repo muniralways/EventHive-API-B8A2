@@ -2,8 +2,8 @@
 
 EventHive is a REST API for browsing events and booking tickets. Organizers can manage their own events. Both roles can book tickets, but organizers cannot book their own events.
 
-- **Live API:** [Not published yet](https://eventhive-api-b8a2.onrender.com/)
-- **Interview video:** [Link pending](https://drive.google.com/drive/folders/1m3_QQCbxZM-Vy1-SSn6MMw5jhDS-Tpqe?usp=sharing)
+- **Live API:** [Live API LINK](https://eventhive-api-b8a2.onrender.com/)
+- **Interview video:** [Interview video](https://drive.google.com/drive/folders/1m3_QQCbxZM-Vy1-SSn6MMw5jhDS-Tpqe?usp=sharing)
 
 ## Run locally
 
