@@ -2,8 +2,8 @@
 
 EventHive is a REST API for browsing events and booking tickets. Organizers can manage their own events. Both roles can book tickets, but organizers cannot book their own events.
 
-- **Live API:** Not published yet
-- **Interview video:** Link pending
+- **Live API:** [Not published yet](https://eventhive-api-b8a2.onrender.com/)
+- **Interview video:** [Link pending](https://drive.google.com/drive/folders/1m3_QQCbxZM-Vy1-SSn6MMw5jhDS-Tpqe?usp=sharing)
 
 ## Run locally
 
@@ -49,4 +49,4 @@ Protected routes accept `Authorization: Bearer <JWT_TOKEN>` or `Authorization: <
 - An event starts with `available_seats` equal to `total_seats`. Changing capacity subtracts only confirmed tickets from the new total. Event deletion returns `data: null`; confirmed bookings block deletion, while cancelled bookings are removed with the event.
 - Booking creates a `confirmed` record and reserves seats together. Booking lists are newest first and include nested `event` data. Cancellation returns the seats once. Changing an event's price does not change old booking totals.
 
-Success uses `{ "success": true, "message": "...", "data": ... }`. Errors use `{ "success": false, "message": "..." }`, with an `errors` array of `{ "field", "message" }` for validation errors. See [Requirement.md](./Requirement.md) for full JSON examples and status codes.
+Success uses `{ "success": true, "message": "...", "data": ... }`. Errors use `{ "success": false, "message": "..." }`, with an `errors` array of `{ "field", "message" }` for validation errors. 
