@@ -14,7 +14,7 @@ npm ci
 cp .env.example .env
 ```
 
-Set your PostgreSQL connection string as `DATABASE_URL` and choose a long random `JWT_SECRET` in `.env`. The example also shows `JWT_EXPIRES_IN` and `PORT`. Do not commit `.env`.
+
 
 Run `npm run db:setup` once to create the tables and database rules before starting the API. You can run it again on an existing database without losing rows.
 
@@ -23,7 +23,6 @@ npm run db:setup
 npm run dev
 ```
 
-The setup adds three database rules: refresh `updated_at` on updates, fill in or validate the price of a new booking, and block event deletion while confirmed bookings exist. Cancelled bookings are still removed with their event. Booking and cancellation should go through the API so that seat counts change with the booking.
 
 The default local URL is `http://localhost:3000`. To run the compiled app, use `npm run build` and then `npm start`. Use `npm run typecheck` to check TypeScript without building.
 
