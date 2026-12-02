@@ -43,9 +43,3 @@ Protected routes accept `Authorization: Bearer <JWT_TOKEN>` or `Authorization: <
 | `GET /api/v1/bookings` | Any authenticated user | None; lists only the caller's bookings | `200 Bookings retrieved successfully` |
 | `PATCH /api/v1/bookings/:id/cancel` | Booking owner | Booking ID in the path | `200 Booking cancelled successfully` |
 
-- Login returns `token` and `user`. Neither auth response includes the password.
-- Event lists are newest first. Search is case-insensitive and matches the title or description. Event detail includes the organizer's `id`, `name`, and `email`.
-- An event starts with `available_seats` equal to `total_seats`. Changing capacity subtracts only confirmed tickets from the new total. Event deletion returns `data: null`; confirmed bookings block deletion, while cancelled bookings are removed with the event.
-- Booking creates a `confirmed` record and reserves seats together. Booking lists are newest first and include nested `event` data. Cancellation returns the seats once. Changing an event's price does not change old booking totals.
-
-Success uses `{ "success": true, "message": "...", "data": ... }`. Errors use `{ "success": false, "message": "..." }`, with an `errors` array of `{ "field", "message" }` for validation errors. 
