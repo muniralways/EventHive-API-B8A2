@@ -150,6 +150,32 @@ src/
 └── utils/                     # AppError, DB error matcher, response helper, shared validators
 ```
 
+## Dependencies
+
+**Runtime** (from `package.json`):
+
+| Package | Version | Purpose |
+| --- | --- | --- |
+| `express` | `^5.3.0` | HTTP framework and routing |
+| `pg` | `^8.23.1` | PostgreSQL client and connection pool |
+| `bcrypt` | `^6.0.0` | Password hashing (cost 12) |
+| `jsonwebtoken` | `^9.0.3` | Signing and verifying JWTs (HS256) |
+| `zod` | `^4.6.7` | Request and environment validation |
+| `dotenv` | `^18.0.10` | `.env` file loading support |
+
+**Development:**
+
+| Package | Version | Purpose |
+| --- | --- | --- |
+| `typescript` | `^7.0.2` | Type checking and building to `dist/` |
+| `tsx` | `^4.23.15` | Running TypeScript directly in dev/watch mode |
+| `@types/express` | `^5.0.6` | TypeScript types for Express |
+| `@types/pg` | `^8.23.1` | TypeScript types for `pg` |
+| `@types/bcrypt` | `^6.0.0` | TypeScript types for bcrypt |
+| `@types/jsonwebtoken` | `^9.0.10` | TypeScript types for jsonwebtoken |
+
+**External requirement:** a running PostgreSQL database and Node.js 22 or 24 LTS.
+
 ## Run Locally
 
 **Prerequisites:** Node.js 22 or 24 LTS and a PostgreSQL database (local or hosted).
